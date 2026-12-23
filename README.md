@@ -15,4 +15,4 @@
   <li><a href="https://willsims.co/compounding">Compounding</a> - Newsletter on using AI to build a great life.</li>
 </ul>
 
-<p><img alt="Pixel art of Greek columns and evergreen forests overlooking blue-green water and an original mountain peak." src="assets/odyssey.svg" width="100%"></p>
+<p><img alt="Oil painting of a Greek ship with a golden sail cresting a wave as Poseidon and his trident emerge from the storm clouds." src="assets/odyssey-storm.svg" width="100%"></p>
